@@ -2,7 +2,7 @@
 
 1. Code
     
-#include <iostream>
+    #include <iostream>
 int main()
 {
     std::cout<< "Hello Wiki"<< std::endl;
